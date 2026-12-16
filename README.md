@@ -24,10 +24,10 @@ The interactive web portfolio is live and deployed at:
 ## 🚀 Featured Open Source Repositories
 
 ### 1. [agentic-qa-mcp-suite](https://github.com/manu-code-maker/agentic-qa-mcp-suite)
-*Autonomous Agentic QA & Test Generation Framework powered by MCP, LLM reasoning, Playwright, and self-healing locators.*
+*Deterministic QA toolkit for AI coding agents: MCP server, Playwright test generation from Gherkin stories, synthetic data and locator suggestions.*
 - **AI Agent Governance:** Strict `AGENTS.md` constitution forbidding flaky patterns (`no waitForTimeout`, `no XPath`, `strictObject` Zod schemas).
-- **Stagehand-Style Action Caching:** Cached resolved locators with 100% confidence for $0 LLM cost and 0ms latency on regressions.
-- **Heuristic Self-Healing:** Autonomous fallback via accessibility tree snapshot when selectors break.
+- **Locator action cache:** resolved locators are stored locally and reused (not re-validated against the live page).
+- **Locator suggestions:** ranked alternatives (test id, role, label, text) for a broken selector; applying them is left to the agent or engineer.
 
 ### 2. [enterprise-playwright-framework](https://github.com/manu-code-maker/enterprise-playwright-framework)
 *Production-grade Playwright & API Hybrid Test Automation Framework.*
