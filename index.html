@@ -116,7 +116,7 @@
           <div class="text-xs sm:text-sm text-slate-400 mt-1">Liderazgo &amp; Automatización QA</div>
         </div>
         <div class="p-4 rounded-xl bg-dark-850/60 border border-slate-800">
-          <div class="text-2xl sm:text-3xl font-extrabold text-brand-400 font-mono">3 repos</div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-brand-400 font-mono">4 repos</div>
           <div class="text-xs sm:text-sm text-slate-400 mt-1">Open source con CI en GitHub Actions</div>
         </div>
         <div class="p-4 rounded-xl bg-dark-850/60 border border-slate-800">
@@ -248,14 +248,14 @@
             </h3>
 
             <p class="mt-4 text-slate-300 text-sm sm:text-base leading-relaxed">
-              Framework de ingeniería agéntica que conecta historias de usuario en Markdown (escenarios Gherkin) con agentes de código (Claude Code / MCP). Transforma automáticamente requerimientos en suites completas de Playwright con asertos semánticos y genera datasets sintéticos relacionales para pruebas de backend.
+              Framework de ingeniería agéntica que conecta historias de usuario en Markdown (escenarios Gherkin) con agentes de código (Claude Code / MCP). Traduce escenarios Given/When/Then a specs de Playwright con aserciones derivadas de cada cláusula (lo que no se puede derivar se marca como pendiente) y genera datos sintéticos de clientes y carritos.
             </p>
 
             <!-- Features Highlights -->
             <ul class="mt-5 space-y-2 text-xs sm:text-sm text-slate-400">
               <li class="flex items-start gap-2">
                 <svg class="w-4 h-4 text-brand-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                <span><strong>Generación Automática:</strong> Pasa de Historia de Usuario a tests ejecutables en Playwright en segundos.</span>
+                <span><strong>Generación Automática:</strong> De historia de usuario a spec de Playwright en segundos; las cláusulas sin patrón quedan marcadas UNMAPPED.</span>
               </li>
               <li class="flex items-start gap-2">
                 <svg class="w-4 h-4 text-brand-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
@@ -263,7 +263,7 @@
               </li>
               <li class="flex items-start gap-2">
                 <svg class="w-4 h-4 text-brand-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
-                <span><strong>Protocolo MCP Integrado:</strong> Servidor MCP local para que el agente inspeccione trazas de red y esquemas de base de datos.</span>
+                <span><strong>Protocolo MCP Integrado:</strong> Servidor MCP por stdio que expone al agente tres herramientas: generar tests, sintetizar datos y sugerir selectores.</span>
               </li>
             </ul>
 
@@ -484,6 +484,58 @@ console.log(<span class="text-emerald-300">`✅ Generated ${suite.tests.length} 
 
             <div class="mt-4 pt-3 border-t border-slate-800 text-[11px] text-slate-500 text-center">
               Contra un servicio mock en el propio runner de GitHub Actions.<br>Comando: <code>jmeter -n -t plan.jmx -l res.jtl -e -o ./report/</code>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+      <!-- PROYECTO 4: REST ASSURED (JAVA) -->
+      <div class="rounded-3xl bg-dark-850 border border-slate-800 overflow-hidden hover:border-brand-500/40 transition-all shadow-xl">
+        <div class="p-8 lg:p-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          
+          <div class="lg:col-span-12">
+            <div class="flex items-center gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-mono font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+                API TESTING · JAVA
+              </span>
+              <span class="text-xs text-slate-400 font-mono">Contract Testing</span>
+            </div>
+
+            <h3 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+              REST API Test Framework (Java · Rest Assured)
+            </h3>
+
+            <p class="mt-4 text-slate-300 text-sm sm:text-base leading-relaxed">
+              Framework de pruebas de API en Java con Rest Assured y JUnit 5: clientes tipados por recurso, especificación de petición compartida, modelos como records y contratos JSON Schema. El servicio bajo prueba se simula con WireMock para que la suite sea determinista y se ejecute en CI sin depender de terceros.</p>
+
+            <ul class="mt-5 space-y-2 text-xs sm:text-sm text-slate-400">
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span><strong>Contratos y casos negativos:</strong> Validación estricta de esquemas JSON (sin campos extra) y escenarios 404, 400 y 401, incluido el flujo login → perfil con token.</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <svg class="w-4 h-4 text-brand-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span><strong>CI en GitHub Actions:</strong> Java 17, caché de Maven y informes de surefire como artefacto; 11 tests en verde.</span>
+              </li>
+            </ul>
+
+            <div class="mt-6 flex flex-wrap gap-2 font-mono text-xs text-slate-300">
+              <span class="px-2.5 py-1 rounded bg-dark-700">Java 17</span>
+              <span class="px-2.5 py-1 rounded bg-dark-700">Rest Assured 5</span>
+              <span class="px-2.5 py-1 rounded bg-dark-700">JUnit 5</span>
+              <span class="px-2.5 py-1 rounded bg-dark-700">WireMock</span>
+              <span class="px-2.5 py-1 rounded bg-dark-700">JSON Schema</span>
+              <span class="px-2.5 py-1 rounded bg-dark-700">Maven</span>
+            </div>
+
+            <!-- Action Link Button -->
+            <div class="mt-5">
+              <a href="https://github.com/manu-code-maker/rest-assured-api-framework" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 hover:bg-emerald-500 hover:text-white transition-all shadow-sm">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                <span>Ver Repositorio Público en GitHub</span>
+              </a>
             </div>
           </div>
 

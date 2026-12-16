@@ -16,7 +16,7 @@ The interactive web portfolio is live and deployed at:
 ### Key Highlights of the Portfolio:
 - **Interactive CI/CD Pipeline Simulator:** Real-time visual validation simulator showing deterministic test execution, API schema gates, and self-healing heuristics.
 - **Architectural Pillars:** Detailed breakdowns of Agentic AI, End-to-End UI & API Automation, Performance & Load Engineering, and DevSecOps Quality Gates.
-- **Open source with CI:** three public repositories (Playwright, JMeter SLA gate, MCP toolkit), each with a GitHub Actions pipeline and an MIT license.
+- **Open source with CI:** four public repositories (Playwright, JMeter SLA gate, MCP toolkit, Java/Rest Assured), each with a GitHub Actions pipeline and an MIT license.
 - **Live Tech Stack Matrix:** Playwright, TypeScript, Python, Java, JMeter, Docker, GitHub Actions, Jenkins, Postman, Model Context Protocol (MCP).
 
 ---
@@ -43,6 +43,11 @@ The interactive web portfolio is live and deployed at:
 - **Automated Deployment Blocking:** Halts CD release pipelines if latency or error thresholds are violated.
 - **JMeter HTML Dashboard Generation:** Automatic archiving of response time distribution and throughput charts.
 
+
+### 4. [rest-assured-api-framework](https://github.com/manu-code-maker/rest-assured-api-framework)
+*Java REST API test framework: Rest Assured, JUnit 5, JSON Schema contracts and a WireMock-simulated service, with GitHub Actions CI.*
+- **Typed clients and records:** one client per resource over a shared request specification.
+- **Contract and negative testing:** strict JSON Schema, 404/400/401 scenarios and a login-to-profile flow.
 ---
 
 ## 📬 Contact & Availability
