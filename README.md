@@ -4,7 +4,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Manuel_Morales-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/qa-manuelm)
 [![Open Source Project](https://img.shields.io/badge/Featured_Repo-agentic--qa--mcp--suite-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manu-code-maker/agentic-qa-mcp-suite)
 
-> **QA Lead & Test Automation Architect** with +6 years of experience designing end-to-end testing architectures, validating high-throughput transactional systems (Carrefour, OSF Digital, Accelya, Bureau Veritas), and pioneering the enterprise adoption of **Agentic AI Testing (Model Context Protocol, Playwright, Zod, Self-Healing)**.
+> **QA Lead & Test Automation Architect** with +7 years of experience designing end-to-end testing architectures, validating high-throughput transactional systems (Carrefour, OSF Digital, Accelya, Bureau Veritas), and pioneering the enterprise adoption of **Agentic AI Testing (Model Context Protocol, Playwright, Zod, Self-Healing)**.
 
 ---
 
@@ -16,7 +16,7 @@ The interactive web portfolio is live and deployed at:
 ### Key Highlights of the Portfolio:
 - **Interactive CI/CD Pipeline Simulator:** Real-time visual validation simulator showing deterministic test execution, API schema gates, and self-healing heuristics.
 - **Architectural Pillars:** Detailed breakdowns of Agentic AI, End-to-End UI & API Automation, Performance & Load Engineering, and DevSecOps Quality Gates.
-- **Measurable Impact:** +6 years QA leadership, 40% reduction in regression cycle times, 0 flaky tests policy, 100% automated CI/CD gating.
+- **Open source with CI:** three public repositories (Playwright, JMeter SLA gate, MCP toolkit), each with a GitHub Actions pipeline and an MIT license.
 - **Live Tech Stack Matrix:** Playwright, TypeScript, Python, Java, JMeter, Docker, GitHub Actions, Jenkins, Postman, Model Context Protocol (MCP).
 
 ---
