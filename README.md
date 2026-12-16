@@ -4,7 +4,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Manuel_Morales-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/qa-manuelm)
 [![Open Source Project](https://img.shields.io/badge/Featured_Repo-agentic--qa--mcp--suite-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manu-code-maker/agentic-qa-mcp-suite)
 
-> **QA Lead & Test Automation Architect** with +6 years of experience designing end-to-end testing architectures, validating high-throughput transactional systems (Carrefour, OSF Digital, Accelya, Bureau Veritas), and pioneering the enterprise adoption of **Agentic AI Testing (Model Context Protocol, Playwright, Zod, Self-Healing)**.
+> **QA Lead & Test Automation Architect** with +7 years of experience designing end-to-end testing architectures, validating high-throughput transactional systems (Carrefour, OSF Digital, Accelya, Bureau Veritas), and pioneering the enterprise adoption of **Agentic AI Testing (Model Context Protocol, Playwright, Zod, Self-Healing)**.
 
 ---
 
@@ -16,7 +16,7 @@ The interactive web portfolio is live and deployed at:
 ### Key Highlights of the Portfolio:
 - **Interactive CI/CD Pipeline Simulator:** Real-time visual validation simulator showing deterministic test execution, API schema gates, and self-healing heuristics.
 - **Architectural Pillars:** Detailed breakdowns of Agentic AI, End-to-End UI & API Automation, Performance & Load Engineering, and DevSecOps Quality Gates.
-- **Measurable Impact:** +6 years QA leadership, 40% reduction in regression cycle times, 0 flaky tests policy, 100% automated CI/CD gating.
+- **Open source with CI:** three public repositories (Playwright, JMeter SLA gate, MCP toolkit), each with a GitHub Actions pipeline and an MIT license.
 - **Live Tech Stack Matrix:** Playwright, TypeScript, Python, Java, JMeter, Docker, GitHub Actions, Jenkins, Postman, Model Context Protocol (MCP).
 
 ---
@@ -24,10 +24,10 @@ The interactive web portfolio is live and deployed at:
 ## 🚀 Featured Open Source Repositories
 
 ### 1. [agentic-qa-mcp-suite](https://github.com/manu-code-maker/agentic-qa-mcp-suite)
-*Autonomous Agentic QA & Test Generation Framework powered by MCP, LLM reasoning, Playwright, and self-healing locators.*
+*Deterministic QA toolkit for AI coding agents: MCP server, Playwright test generation from Gherkin stories, synthetic data and locator suggestions.*
 - **AI Agent Governance:** Strict `AGENTS.md` constitution forbidding flaky patterns (`no waitForTimeout`, `no XPath`, `strictObject` Zod schemas).
-- **Stagehand-Style Action Caching:** Cached resolved locators with 100% confidence for $0 LLM cost and 0ms latency on regressions.
-- **Heuristic Self-Healing:** Autonomous fallback via accessibility tree snapshot when selectors break.
+- **Locator action cache:** resolved locators are stored locally and reused (not re-validated against the live page).
+- **Locator suggestions:** ranked alternatives (test id, role, label, text) for a broken selector; applying them is left to the agent or engineer.
 
 ### 2. [enterprise-playwright-framework](https://github.com/manu-code-maker/enterprise-playwright-framework)
 *Production-grade Playwright & API Hybrid Test Automation Framework.*
